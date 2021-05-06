@@ -19,7 +19,8 @@
 	 
 ## Style
 **This describes the tone of submissions**
-Submissions should bear in mind the journal’s engagement with small-gauge scholarship and middle-state publication. We are not a traditional research journal and favor short (no longer than 3,000 words, up to 4,000 words with permission of editor), timely pieces that feature original thought and arguments in progress rather than reviews of the literature.
-Submissions should be written for a highly diverse audience within and beyond academia.
-Submissions (especially in the Trend, Q&A, Roundtable, and similar categories) may assume a more conversational and less formal tone.
-Wherever possible submissions should draw on the journal’s online status and multimedia capabilities to link to or interpolate cited or discussed material rather than using a traditional endnote. The exception to this is for direct quotation or specific page citation of material that is not web-based.
+- Submissions should bear in mind the journal’s engagement with small-gauge scholarship and middle-state publication. 
+- We are not a traditional research journal and favor short (no longer than 3,000 words, up to 4,000 words with permission of editor), timely pieces that feature original thought and arguments in progress rather than reviews of the literature.
+- Submissions should be written for a highly diverse audience within and beyond academia.
+- Submissions (especially in the Trend, Q&A, Roundtable, and similar categories) may assume a more conversational and less formal tone.
+- Wherever possible submissions should draw on the journal’s online status and multimedia capabilities to link to or interpolate cited or discussed material rather than using a traditional endnote. The exception to this is for direct quotation or specific page citation of material that is not web-based.
