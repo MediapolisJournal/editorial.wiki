@@ -7,7 +7,6 @@
 * For Editorial Staff
   * [Audio Editing](./Audio-Editing)
   * [Metadata Workflow](./Metadata-Workflow)
-  * [The WordPress Bio Box](./The-WordPress-Bio-Box)
   * [Working with Wordpress](./Working-with-Wordpress)
 
 
