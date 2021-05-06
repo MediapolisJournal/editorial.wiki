@@ -1,10 +1,12 @@
   * [Home](./Home)
-  * [Audio Editing](./Audio-Editing)
+* For Prospective Authors
   * [Copyright Notice](./Copyright-Notice)
   * [Editorial Policy and Submission Guidelines](./Editorial-Policy-and-Submission-Guidelines)
   * [Formatting and Style](./Formatting-and-Style)
-  * [Metadata Workflow](./Metadata-Workflow)
   * [Review Guidelines](./Review Guidelines)
+* For Editorial Staff
+  * [Audio Editing](./Audio-Editing)
+  * [Metadata Workflow](./Metadata-Workflow)
   * [The WordPress Bio Box](./The-WordPress-Bio-Box)
   * [Working with Wordpress](./Working with Wordpress)
 
