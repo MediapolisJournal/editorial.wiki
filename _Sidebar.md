@@ -1,4 +1,4 @@
-![](https://github.com/MediapolisJournal/editorial/blob/main/Mediapolis%20social%20card.png)
+![](https://github.com/MediapolisJournal/editorial/blob/main/Mediapolis%20menu.png)
   * [Home](./Home)
 * For Prospective Authors
   * [Copyright Notice](./Copyright-Notice)
